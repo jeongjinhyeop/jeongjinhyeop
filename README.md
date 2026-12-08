@@ -154,3 +154,34 @@ Java와 Spring 기반으로 2년 1개월간 통신사 상용 시스템을 개발
 
 ---
 
+
+## Awards & Activities
+
+### Awards
+
+- 2026.11 | 프로그래머스 백엔드 데브코스 최종 프로젝트 종합 1위 (Y:ON)
+- 2026.09 | 프로그래머스 백엔드 데브코스 3차 프로젝트 종합 1위 (Gudit)
+- 2026.08 | 프로그래머스 백엔드 데브코스 2차 프로젝트 종합 1위 (Gudit)
+- 2021.12 | 전북대학교 교내 캡스톤 디자인 경진대회 동상
+
+### Education
+
+- 2026.06 ~ 2026.11 | 프로그래머스 백엔드 데브코스 11기
+- 2022.08 ~ 2023.01 | Java 웹 개발 과정 800시간 수료
+- 2015.03 ~ 2023.02 | 전북대학교 전자공학부 졸업
+
+### Certifications
+
+- 2023.03 | 정보처리산업기사
+- 2022.09 | 전기기사
+
+---
+
+
+## Contact
+
+[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:이메일주소)
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=flat-square&logo=notion&logoColor=white)](포트폴리오링크)
+[![Resume](https://img.shields.io/badge/Resume-4169E1?style=flat-square&logo=readme&logoColor=white)](이력서링크)
+
+![footer](https://capsule-render.vercel.app/api?type=waving&color=25374D&height=100&section=footer)
