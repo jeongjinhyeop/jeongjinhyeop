@@ -18,7 +18,7 @@ Java와 Spring 기반으로 2년 1개월간 통신사 상용 시스템을 개발
 
 ## Contact
 
-[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:jhh9619@gmail.com)
+[![Email](https://img.shields.io/static/v1?label=&message=jhh9619%40gmail.com&color=EA4335&style=flat-square&logo=gmail&logoColor=white)](mailto:jhh9619@gmail.com)
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=flat-square&logo=notion&logoColor=white)](https://app.notion.com/p/Backend-Developer-Portfolio-3d077600326a80cda42dfb5b8bedb592)
 [![Resume](https://img.shields.io/badge/Resume-4169E1?style=flat-square&logo=readme&logoColor=white)](https://app.notion.com/p/3d077600326a80499324fee762e479b8?source=copy_link)
 
