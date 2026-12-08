@@ -26,7 +26,6 @@ Java와 Spring 기반으로 2년 1개월간 통신사 상용 시스템을 개발
 ![Spring Data JPA](https://img.shields.io/badge/Spring_Data_JPA-6DB33F?style=flat-square&logo=spring&logoColor=white)
 ![MyBatis](https://img.shields.io/badge/MyBatis-333333?style=flat-square)
 
-### Database & Messaging
 
 ### Database & Messaging
 
@@ -36,7 +35,6 @@ Java와 Spring 기반으로 2년 1개월간 통신사 상용 시스템을 개발
 ![AWS SQS](https://img.shields.io/badge/AWS_SQS-FF4F8B?style=flat-square&logo=amazonsqs&logoColor=white)
 ![Firebase FCM](https://img.shields.io/badge/Firebase_FCM-FFCA28?style=flat-square&logo=firebase&logoColor=black)
 
-### Infrastructure & CI/CD
 
 ### Infrastructure & CI/CD
 
