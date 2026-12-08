@@ -96,3 +96,61 @@ Java와 Spring 기반으로 2년 1개월간 통신사 상용 시스템을 개발
 ---
 
 
+## Featured Projects
+
+### [Y:ON (와이온)](https://github.com/prgrms-be-devcourse/NBE11-13-final-Team03)
+
+**개인 맞춤형 청년 지원정책 추적·알림 서비스**
+
+`2026.10 ~ 2026.11` · 4인 팀 프로젝트
+
+`Java` `Spring Boot` `Spring Security` `PostgreSQL` `AWS SQS` `Firebase FCM` `Docker` `GitHub Actions`
+
+**담당**
+
+- 청년 지원정책 추적·알림 시스템 설계 및 개발
+- Application·Notification 서비스 분리 및 비동기 메시징 구조 구축
+- 웹 푸시·인앱 알림 및 예약 발송
+- Kakao OAuth2·JWT 기반 인증 및 세션 관리
+
+**주요 경험**
+
+- 청년정책의 신청 일정·버전·사용자 조건 변경을 감지하는 **개인 맞춤형 추적·알림 시스템 설계 및 개발 주도**
+- **Application·Notification 서비스 분리 및 Transactional Outbox·AWS SQS 기반 비동기 메시징 구조 구축**을 통한 서비스 간 결합도와 메시지 유실 위험 감소
+- **SKIP LOCKED 기반 발행 작업 동시성 제어**, 지수 백오프 기반 재시도 및 멱등 소비 구현
+- 반복적인 메시지 소비 실패에 대응하기 위한 **DLQ·Redrive Policy 구성**
+- 정책·사용자 조건의 변경 여부를 사전 비교하는 추적 배치 최적화, 정책 708건 대상 검증에서 **변경 없는 회차의 잠금 관측 시도 0건 확인**
+- FCM 기반 웹 푸시·인앱 알림 및 예약 발송 시스템 구현, **수신 동의·탈퇴·만료·다중 기기를 고려한 발송 제어**
+- Kakao OAuth2·JWT 기반 인증 및 세션 관리 구현, 토큰 재발급·로그아웃·회원 탈퇴 및 카카오 계정 연결 해제 처리
+
+🏆 **프로그래머스 백엔드 데브코스 최종 프로젝트 종합 1위**
+
+---
+
+### [Gudit (구딧)](https://github.com/prgrms-be-devcourse/NBE11-13-3-Team03)
+
+**한정 수량 굿즈의 안정적인 선착순 구매를 위한 타임세일 서비스**
+
+`2026.08 ~ 2026.09` · 3인 팀 프로젝트
+
+`Java` `Spring Boot` `PostgreSQL` `Redis` `Lua Script` `k6` `Docker` `Prometheus` `Grafana` `Loki`
+
+**담당**
+
+- 상품·판매·재고 도메인 개발
+- Redis 기반 재고 처리 및 동시성 제어
+- RDB·Redis 간 데이터 정합성 관리
+- 부하 테스트 및 모니터링·로깅 환경 구축
+
+**주요 경험**
+
+- 타임세일 동시 주문 환경에서 **Redis Lua Script를 활용해 판매 기간·구매 제한 검증 및 재고 차감·구매 수량 갱신을 단일 원자적 연산으로 처리**
+- RDB 주문 처리 실패 시 **TransactionSynchronization.afterCompletion() 기반 롤백 감지 및 Redis 재고 보상 로직 구현**을 통한 데이터 정합성 유지
+- 판매 시작 전 Redis Warm-up 및 판매 종료 후 RDB 최종 재고 동기화 구조 설계
+- **k6 기반 7개 동시성 시나리오 및 부하·소크 테스트**를 통한 데이터 정합성과 성능 검증
+- Grafana·Loki 기반 중앙 로깅 및 모니터링 대시보드 구축을 통한 **타임세일 트래픽 유입 시 Outbox 및 주문 처리 상태 추적 체계 마련**
+
+🏆 **프로그래머스 백엔드 데브코스 2·3차 프로젝트 종합 1위**
+
+---
+
